@@ -210,35 +210,6 @@ ipconfig
 - Basic network troubleshooting
 - TTL observation during connectivity tests
 
-## 12. What I Learned
-
-In this lab, I practiced segmenting a network into multiple VLANs and enabling communication between them using a router with separate physical interfaces.
-
-Key takeaways:
-
-- Each VLAN represents a separate Layer 2 broadcast domain.
-- Each VLAN requires an IP subnet and a suitable default gateway for inter-VLAN communication.
-- A router can route traffic between VLANs when it has an interface configured in each VLAN's subnet.
-- Routers do not forward Layer 2 broadcast traffic between these networks.
-- Ping tests help verify end-to-end IP connectivity.
-
-Before the router interfaces and PC default gateways were configured, communication between the VLANs failed. After configuration, inter-VLAN communication was successful in the recorded tests.
-
-## 13. Lab Completion
-
-**Status:** Completed
-
-**Topics covered:**
-
-- VLANs
-- Access Ports
-- Inter-VLAN Routing Using Physical Router Interfaces
-- Broadcast Domains
-- IPv4 Addressing
-- Default Gateway Configuration
-- Connectivity Verification
-
----
 
 **Author:** Nihad Baghirov  
 **Portfolio:** CCNA Enterprise Networking Labs
